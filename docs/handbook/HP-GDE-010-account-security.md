@@ -1,5 +1,5 @@
 # Account Security Setup
-Code: HP-GDE-010 · Version 2.0 · Effective 2026-10-26 · Owner: Administration · For: department members, contractors and anyone with access
+Code: HP-GDE-010 · Version 2.1 · Effective 2026-12-03 · Owner: Administration · For: department members, contractors and anyone with access
 
 Step by step setup for the rules in the [Security Policy](HP-POL-004-security-policy.md). About 20 minutes.
 
@@ -36,7 +36,7 @@ Use one (Bitwarden, KeePassXC, 1Password). Shared team credentials live only the
 Once you join a department, Administration issues your Hound ID ([HP-GDE-009](HP-GDE-009-grades-records-hound-ids.md)). Anyone can check it on the Verify page, so nobody can pretend to be you. The **signing key** from step 3 is also how you prove the card is yours.
 
 ## 7. Signing in to the website
-**Sign in** uses your GitHub account and its two-factor login. There is no separate password. To remove the website's access at any time: GitHub → **Settings → Applications → Authorized GitHub Apps → Hound ID Sign-in → Revoke**.
+Our websites have no sign-in and never ask for a password: your Hound ID is your GitHub account, and claims and restricted documents go through GitHub, protected by your two-factor login. If you once authorized the old **Hound ID Sign-in** app, you can remove it: GitHub → **Settings → Applications → Authorized GitHub Apps**.
 
 ## If something goes wrong
 Lost device, leaked token or a strange login: tell Administration right away and follow [HP-SOP-006](HP-SOP-006-security-incident.md). Reporting fast is never held against you.

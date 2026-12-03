@@ -1,5 +1,5 @@
 # Security Policy for Team Members
-Code: HP-POL-004 · Version 2.0 · Effective 2026-10-26 · Owner: Administration · Applies to: department members, seat holders and anyone with access
+Code: HP-POL-004 · Version 2.1 · Effective 2026-12-03 · Owner: Administration · Applies to: department members, seat holders and anyone with access
 
 To report a vulnerability as an outsider, use the security contact in the affected project's repository (the *Security* tab on GitHub, "Report a vulnerability").
 
@@ -16,7 +16,7 @@ To report a vulnerability as an outsider, use the security contact in the affect
 - Bot tokens are created for one job, used from an environment variable, and reset right after.
 - The records signing key stays on the signer's own machine.
 - GitHub secret scanning and push protection stay on.
-- The sign-in app's client secret lives only in the relay's encrypted settings, never in a repository, chat or file. Rotate it every six months and at once if it may have leaked.
+- Our websites run no server and hold no secret: identity and access are GitHub's (ADR 0021). A new service that needs a secret needs a decision record first.
 
 ## 3. Access
 - Least access: people get the rights their department needs, nothing more. GitHub team membership also decides who can read the restricted document repositories. Nothing secret is ever kept in public documents.

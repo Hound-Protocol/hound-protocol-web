@@ -1,5 +1,5 @@
 # Contract Lifecycle
-Code: HP-SOP-001 · Version 2.0 · Effective 2026-10-26 · Owner: Development · Used by: Development, Quality, contractors
+Code: HP-SOP-001 · Version 2.1 · Effective 2026-12-03 · Owner: Development · Used by: Development, Quality, contractors
 
 ## Purpose
 How a piece of work goes from an idea to a signed contributor record. It applies to every project that takes contracts.
@@ -9,7 +9,7 @@ How a piece of work goes from an idea to a signed contributor record. It applies
 |---|---|---|---|
 | 1 | **Draft** | Development | The project's contract list has an entry with goal, deliverable, acceptance criteria and difficulty |
 | 2 | **Publish** | Development | Issue created with labels `contract`, an area label, `difficulty:easy|medium|hard`, and `core` where it applies ([HP-SOP-010](HP-SOP-010-publishing-contracts.md)) |
-| 3 | **Claim** | Contractor | **Claim** on the contract board (signed in with GitHub), or comment `/claim`. The claims workflow assigns them at once. Several people can claim one contract (up to 10) |
+| 3 | **Claim** | Contractor | Comment `/claim` on the contract's GitHub issue (the contract board's **Claim on GitHub** button copies it and opens the issue). The claims workflow assigns them at once. Several people can claim one contract (up to 10) |
 | 4 | **Deliver** | Contractor | Pull request with `Closes #<issue>`, template filled in |
 | 5 | **Review** | Quality | Every acceptance criterion checked, CI green ([HP-SOP-002](HP-SOP-002-pull-request-review.md)) |
 | 6 | **Merge** | Quality | Pull request merged, issue closes |

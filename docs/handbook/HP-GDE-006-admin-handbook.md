@@ -1,5 +1,5 @@
 # Administration Handbook
-Code: HP-GDE-006 · Version 2.0 · Effective 2026-10-26 · Owner: Administration · For: Administration Department and seat holders
+Code: HP-GDE-006 · Version 2.1 · Effective 2026-12-03 · Owner: Administration · For: Administration Department and seat holders
 
 ## What Administration owns
 Direction and decisions, seats and access, legal stance and funding, the community and moderation, and recruiting. See [Governance](../governance.md) and [Departments](../departments.md).
@@ -12,7 +12,7 @@ Direction and decisions, seats and access, legal stance and funding, the communi
 | GitHub Pages | Source: GitHub Actions, or the `main` branch for simple static sites |
 | Discord | See [HP-SOP-008](HP-SOP-008-discord-administration.md); server widget on; release webhook stored as the `DISCORD_RELEASE_WEBHOOK` repository secret |
 | Backups | Weekly on the owner's computer plus encrypted cloud copy ([HP-SOP-009](HP-SOP-009-backup-and-restore.md)) |
-| Sign-in | GitHub App **Hound ID Sign-in** (Contents: read-only, installed only on the restricted document repositories); relay with the client secret as an encrypted variable |
+| Hound ID and access | No website sign-in: claims and restricted documents go through GitHub teams; guests are invited to a team for a while (ADR 0021) |
 | Restricted documents | Private repositories for staff (LV3 and up), leads (LV5 and up) and admin (LV6 and up). Team membership is what opens them |
 
 ## Regular duties
