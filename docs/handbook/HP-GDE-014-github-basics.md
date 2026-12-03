@@ -1,7 +1,7 @@
 # GitHub Basics
-Code: HP-GDE-014 · Version 2.0 · Effective 2026-10-26 · Owner: Development · For: everyone new to GitHub
+Code: HP-GDE-014 · Version 2.1 · Effective 2026-12-03 · Owner: Development · For: everyone new to GitHub
 
-GitHub is where Hound Protocol's code, documents, contract boards and releases live. You need a free account to report problems, take contracts or sign in to our websites. This guide takes you from no account to your first pull request. No programming is needed for most of it.
+GitHub is where Hound Protocol's code, documents, contract boards and releases live. You need a free account to report problems, take contracts and prove your Hound ID on our websites. This guide takes you from no account to your first pull request. No programming is needed for most of it.
 
 ## 1. Words you will see
 | Word | What it means here |
@@ -21,7 +21,7 @@ GitHub is where Hound Protocol's code, documents, contract boards and releases l
 1. Go to **github.com** and choose **Sign up**. Use an email address you will keep.
 2. Pick a user name. It is public and it is how we credit you, on the contributor wall and in your records.
 3. Turn on **two-factor authentication**: your picture (top right) → **Settings** → **Password and authentication** → **Enable two-factor authentication**. Use an authenticator app or a passkey, and save the recovery codes somewhere safe and offline. Two-factor is required to work with us ([HP-POL-004](HP-POL-004-security-policy.md), step by step in [HP-GDE-010](HP-GDE-010-account-security.md)).
-4. Optional: add a picture and a display name in **Settings → Public profile**. Your picture appears on your keycard when you sign in to our website.
+4. Optional: add a picture and a display name in **Settings → Public profile**. Your picture appears on your keycard on our websites.
 
 ## 3. Find your way around a repository
 Open the project's repository from [Projects](../projects.md).
@@ -41,7 +41,7 @@ Open the project's repository from [Projects](../projects.md).
 ## 5. Take a contract
 Contracts open to contractors when the project says so ([HP-SOP-010](HP-SOP-010-publishing-contracts.md)); the board may show the plan before then.
 1. On the project's contribute page, pick a contract whose dependencies are done, and open it on GitHub.
-2. Press **Claim** on the card (signed in), or comment exactly `/claim` on the issue. **Unclaim** (or `/unclaim`) leaves it.
+2. Comment exactly `/claim` on the issue (the website's **Claim on GitHub** button copies it and opens the issue). `/unclaim` leaves it.
 3. Read the goal, the deliverable and the acceptance criteria. Ask questions on the issue, so everyone can see the answer.
 
 ## 6. Change a document in the browser (no tools needed)

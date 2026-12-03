@@ -1,5 +1,5 @@
 # Banning an Account (LV0)
-Code: HP-SOP-012 · Version 2.0 · Effective 2026-10-26 · Owner: Administration · Used by: Administration (LV6) and the owner
+Code: HP-SOP-012 · Version 2.1 · Effective 2026-12-03 · Owner: Administration · Used by: Administration (LV6) and the owner
 
 A ban (**LV0**) removes a person from Hound Protocol: no sign-in, no contracts, no Discord, and no access to any project's sessions. It is the last step after the [Accountability Policy](HP-POL-009-accountability.md) and [Community Moderation](HP-POL-005-community-moderation.md), or the first step for serious harm (harassment, threats, piracy, cheating in other people's games, attacks on a project).
 
@@ -17,11 +17,11 @@ A ban (**LV0**) removes a person from Hound Protocol: no sign-in, no contracts, 
 3. If the account is younger than 30 days and tied to an earlier ban, note the link: it is the same person.
 
 ## Ban, in this order
-1. **Sign-in relay:** add the number to the relay's secret list of banned GitHub IDs (comma separated) and deploy. From then on that account is refused at sign-in and sees *Access revoked · LV0*.
-2. **GitHub:** Hound-Protocol → Settings → **Moderation → Blocked users** → block the account. Remove it from every team.
+1. **GitHub organization block:** Settings → Moderation → Blocked users → block the account. It can no longer comment (so it cannot `/claim`), open issues or pull requests. Remove it from every team, which closes the restricted documents.
+2. **GitHub, outside collaborator:** if they were invited to any repository directly, remove them there too.
 3. **Discord:** ban the linked Discord user ID (Server Settings → Bans, or right-click → Ban), with the reason.
 4. **Staff card:** if the person holds a Hound ID, revoke it: `records.py staff-revoke --id HND-NNNN --reason "Banned (HP-SOP-012)"`.
-5. **Guest passes:** if the person holds one, revoke it on your Profile (owner only).
+5. **Guest access:** a guest invited to a team loses it with step 1; mark the guest log in `hp-admin`.
 6. **Project accounts:** add any linked project account to that project's own ban list, as its documents describe.
 
 ## New accounts
