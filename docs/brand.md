@@ -6,7 +6,7 @@ This is the brand of the organization. Each project has its own brand, kept in t
 ## The mark
 | Mark | Meaning | Files (`assets/brand/`) |
 |---|---|---|
-| **Hound Protocol**: a geometric hound face over a red slash, with HOUND / PROTOCOL beneath (lockup) | The organization: watchful, sharp, organized like a unit | `hound-protocol-mark.svg` (no name), `hound-protocol-lockup.svg` (with name), each with `-mono` and `-light`; `hound-protocol-avatar.png` |
+| **Hound Protocol**: a hound's head in profile over a red slash, with HOUND / PROTOCOL beneath (lockup) | The organization: watchful, sharp, organized like a unit | `hound-protocol-mark.svg` (no name), `hound-protocol-lockup.svg` (with name), each with `-mono` and `-light`; `hound-protocol-avatar.png` |
 
 The mark is original vector artwork drawn in code. There is no generative AI imagery ([HP-POL-002](handbook/HP-POL-002-ai-use-policy.md)). The website's tab icon is `assets/img/favicon.svg`.
 
@@ -14,7 +14,7 @@ The mark is original vector artwork drawn in code. There is no generative AI ima
 | Name | Hex | Use |
 |---|---|---|
 | Field white | `#e9edee` | Marks and text on dark |
-| Hound red | `#d0303a` | The slash, ring, eye and collar. Hound Protocol is white, black and red |
+| Hound red | `#d0303a` | The slash and the line under the name. Hound Protocol is white, black and red |
 | Hound red, bright | `#ff4b55` | Highlights and focus on dark backgrounds |
 | Night | `#0b0e10` | Backgrounds and the insignia field |
 | Ink | `#08090a` | The deepest background, behind the website |

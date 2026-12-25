@@ -6,7 +6,7 @@ How to use the Hound Protocol name, logo and colors. The full reference is the [
 ## The brand
 | Brand | Colors | Mark |
 |---|---|---|
-| **Hound Protocol** (the organization) | White, black and red | The hound in a black hexagon, with a red slash, eye and collar |
+| **Hound Protocol** (the organization) | White, black and red | The hound's head in profile over a red slash |
 
 Files are in `assets/brand/` of the website repository: full color, one color (`-mono`), light backgrounds (`-light`), lockups with the name, and a 512 px avatar.
 
